@@ -50,6 +50,17 @@ ${randomCharacter} weighs 300 pounds, and it was a hot day.';
 
 // Event listener and partial generate function definition
 
+newStory = returnRandomStoryString();
+if (customName.value !== "") {
+  newStory = newStory.replace("Bob", customName.value);
+}
+if (document.getElementById("uk").checked) {
+  const weight = Math.round(300 * 0.0714286) + " stone";
+  const temperature = Math.round((94 - 32) * (5 / 9)) + " centigrade";
+  newStory = newStory.replace("94 Fahrenheit", temperature);
+  newStory = newStory.replace("300 pounds", weight);
+}
+
 generateBtn.addEventListener("click", generateStory);
 
 function generateStory() {
@@ -58,9 +69,12 @@ function generateStory() {
   }
 
   if (document.getElementById("uk").checked) {
-    const weight = Math.round(300);
-    const temperature = Math.round(94);
+    const weight = Math.round(300 * 0.0714286) + " stone";
+    const temperature = Math.round((94 - 32) * (5 / 9)) + " centigrade";
+    newStory = newStory.replace("94 Fahrenheit", temperature);
+    newStory = newStory.replace("300 pounds", weight);
   }
+
 
   // TODO: replace "" with the correct expression
   story.textContent = "";
