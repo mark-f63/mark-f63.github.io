@@ -11,3 +11,21 @@ const images = [
     {filename: "pic4.jpg", alt: "Section of wall from a pharoah's tomb"},
     {filename: "pic5.jpg", alt: "Large moth on a leaf"}
 ]
+
+const baseURL = "https://mdn.github.io/shared-assets/images/examples/learn/gallery/";
+
+// Loop for images
+for (const image of images) {
+    const newImage = document.createElement("img");
+    newImage.src = `${baseURL}${image.filename}`;
+    newImage.alt = image.alt;
+    newImage.tabIndex = 0;
+    thumbBar.appendChild(newImage);
+    newImage.addEventListener("click", updateDisplayedImage);
+    newImage.addEventListener("keydown", (e) => {
+        if (e.code === "Enter") {
+            updateDisplayedImage(e);
+        }
+    });
+}
+
