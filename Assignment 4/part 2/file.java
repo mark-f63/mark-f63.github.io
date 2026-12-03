@@ -14,7 +14,7 @@ const images = [
 
 const baseURL = "https://mdn.github.io/shared-assets/images/examples/learn/gallery/";
 
-// Loop for images
+// Loop for images, mouse click and keyboard events
 for (const image of images) {
     const newImage = document.createElement("img");
     newImage.src = `${baseURL}${image.filename}`;
@@ -29,3 +29,26 @@ for (const image of images) {
     });
 }
 
+/**
+ * Function to update the displayed image when a thumbnail is clicked
+ */
+function updateDisplayedImage(e) {
+    displayedImage.src = e.target.src;
+    displayedImage.alt = e.target.alt;
+}
+
+/**
+ * darkening the overlay when the button is clicked
+ */
+btn.addEventListener("click", () => {
+    const currentClass = btn.getAttribute("class");
+    if (currentClass === "dark") {
+        btn.setAttribute("class", "light");
+        btn.textContent = "Lighten";
+        overlay.style.backgroundColor = "rgba(0 0 0 / 0.5)";
+    } else {
+        btn.setAttribute("class", "dark");
+        btn.textContent = "Darken";
+        overlay.style.backgroundColor = "rgba(0 0 0 / 0)";
+    }
+});
