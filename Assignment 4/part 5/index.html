@@ -21,9 +21,8 @@ Description: Assignment 4 part 5 feedback form-->
     to win prizes.</p>
 
     <form>
-        <div>class="form-selection"></div>
+        <div>class="form-selection">
         <h2>Facilities</h2>
-
         <fieldset>
             <legend>Was the porridge</legend>
             <input type="radio" id="porridge-1" name="porridge" value="hot" checked />
@@ -47,54 +46,57 @@ Description: Assignment 4 part 5 feedback form-->
             <label for="beds-right">Just right?</label>
         </fieldset>
 
-    <legend>Describe the chairs</legend>
-    <input type="radio" id="chairs-1" name="chairs" value="comfy" />
-    <label for="chairs-comfy">Comfy</label>
+        <fieldset>
+            <legend>Describe the chairs (select all you agree with)</legend>
 
-    <input type="radio" id="chairs-2" name="chairs" value="luxurious" />
-    <label for="chairs-luxurious">Luxurious</label>
+            <input type="radio" id="chairs-1" name="chairs" value="comfy" />
+            <label for="chairs-comfy">Comfy</label>
 
-    <input type="radio" id="chairs-3" name="chairs" value="hi-tech" />
-    <label for="chairs-hitech">Hi-tech</label>
+            <input type="radio" id="chairs-2" name="chairs" value="luxurious" />
+            <label for="chairs-luxurious">Luxurious</label>
 
-    <input type="radio" id="chairs-4" name="chairs" value="pretty" />
-    <label for="chairs-pretty">Pretty</label>
+            <input type="radio" id="chairs-3" name="chairs" value="hi-tech" />
+            <label for="chairs-hitech">Hi-tech</label>
 
-    <input type="radio" id="chairs-5" name="chairs" value="majestic" />
-    <label for="chairs-majestic">Majestic</label>
+            <input type="radio" id="chairs-4" name="chairs" value="pretty" />
+            <label for="chairs-pretty">Pretty</label>
 
-    --
+            <input type="radio" id="chairs-5" name="chairs" value="majestic" />
+            <label for="chairs-majestic">Majestic</label>
+        </fieldset>
+        </div>
+        
+        <div class="form-selection"></div>
+        <h3>About your hosts</h3>
 
-    <h3>About your hosts</h3>
+        <div class="separator">
+            <label>Who's your favorite bear?</label>
+            <select name="favorite" id="favorite">
+                <option value="papa-bear">Papa Bear</option>
+                <option value="mama-bear">Mama Bear</option>
+                <option value="junior">Junior</option>
+                <option value="dozer">Dozer</option>
+            </select>
+        </div>
 
-    <legend>Who's your favorite bear?</legend>
-    <input type="radio" id="bear-papa" name="favorite-bear" value="papa" />
-    <label for="bear-papa">Papa bear</label>
-    <input type="radio" id="bear-mama" name="favorite-bear" value="mama" />
-    <label for="bear-mama">Mama bear</label>
-    <input type="radio" id="bear-junior" name="favorite-bear" value="junior" />
-    <label for="bear-junior">Junior</label>
-    <input type="radio" id="bear-dozer" name="favorite-bear" value="dozer" />
-    <label for="bear-dozer">Dozer</label>
+    <div class="separator">
+        <label>Which greeting did you prefer?</label>
+        <select name="greeting-preference" id="greeting-preference">
+            <option value="wave">Wave</option>
+            <option value="friendly">Friendly greeting</option>
+            <option value="growl">Growl</option>
+            <option value="claw">Claw marks in the door</option>
+        </select>
+    </div>
 
-    <legend>Which greeting did you prefer?</legend>
-    <input type="radio" id="greeting-wave" name="greeting" value="wave" />
-    <label for="greeting-wave">Wave</label>
-    <input type="radio" id="greeting-friendly" name="greeting" value="friendly" />
-    <label for="greeting-friendly">Friendly greeting</label>
-    <input type="radio" id="greeting-growl" name="greeting" value="growl" />
-    <label for="greeting-growl">Growl</label>
-    <input type="radio" id="greeting-claw" name="greeting" value="claw" />
-    <label for="greeting-claw">Claw marks in the door</label>
-
-    --
+    </fieldset>
 
     <h2>Any other feedback?</h2>
 
     <label for="comments">Please share your comments:</label>
     <textarea id="comments" name="comments"></textarea>
 
-    --
+    </fieldset>
 
     <h2>Your details</h2>
 
@@ -107,11 +109,10 @@ Description: Assignment 4 part 5 feedback form-->
     <label for="phone">Phone</label>
     <input type="tel" id="phone" name="phone" />
 
-    --
+    </fieldset>
 
     <button>Submit</button>
 
-    --
     </form>
   </body>
 </html>
