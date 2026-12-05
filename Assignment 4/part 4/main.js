@@ -6,6 +6,9 @@ const ctx = canvas.getContext("2d");
 const width = (canvas.width = window.innerWidth);
 const height = (canvas.height = window.innerHeight);
 
+const paragraph = document.querySelector("p");
+let count = 0;
+
 // function to generate random number
 
 function random(min, max) {
@@ -32,6 +35,7 @@ class Ball extends shape {
     super(x, y, velX, velY);
     this.color = color;
     this.size = size;
+    this.exists = true;
   }
 
   draw() {
@@ -120,21 +124,24 @@ class EvilCircle extends shape {
     if (this.y - this.size <= 0) {
       this.y = this.size;
     }
-    collisionDetect();
-    for (const ball of balls) {
-        if (ball.exists) {
-            const dx = this.x - ball.x;
-            const dy = this.y - ball.y;
-            const distance = Math.sqrt(dx * dx + dy * dy);
+  }
 
-            if (distance < this.size + ball.size) {
-                ball.exists = false;
-                count--;
-                p.textContent = "Ball count: " + count;
-            }
+  collisionDetect() {
+    for (const ball of balls) {
+      if (ball.exists) {
+        const dx = this.x - ball.x;
+        const dy = this.y - ball.y;
+        const distance = Math.sqrt(dx * dx + dy * dy);
+
+        if (distance < this.size + ball.size) {
+          ball.exists = false;
+          count--;
+          paragraph.textContent = "Ball count: " + count;
         }
+      }
     }
   }
+}
 
 const balls = [];
 
@@ -156,17 +163,24 @@ while (balls.length < 25) {
   paragraph.textContent = "Ball count: " + count;
 }
 
-
+//create the evil circle
+const evilcircle = new EvilCircle(random(0, width), random(0, height));
 
 function loop() {
   ctx.fillStyle = "rgba(0, 0, 0, 0.25)";
   ctx.fillRect(0, 0, width, height);
 
   for (const ball of balls) {
-    ball.draw();
-    ball.update();
-    ball.collisionDetect();
+    if (ball.exists) {
+      ball.draw();
+      ball.update();
+      ball.collisionDetect();
+    }
   }
+
+  evilcircle.draw();
+  evilcircle.checkBounds();
+  evilcircle.collisionDetect();
 
   requestAnimationFrame(loop);
 }
