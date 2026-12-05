@@ -14,50 +14,78 @@ Description: Assignment 4 part 5 feedback form-->
   <body>
     <h1>We want your feedback!</h1>
 
-    <p>We're very excited that you visited the little house in the woods,
+    <p>We're very excited that you visited the <a href="#">little house in the woods</a>,
     and we want to hear what you thought of it! Please fill in the below
     sections. You don't need to provide your name or contact details, but
-    if you do, we'll enter you into a prize draw where you'll have a chance
+    if you do, we'll enter you into a <a href="#">prize draw</a> where you'll have a chance
     to win prizes.</p>
 
     <form>
+        <div>class="form-selection"></div>
+        <h2>Facilities</h2>
 
-    </form>
-    
-    <h2>Facilities</h2>
+        <fieldset>
+            <legend>Was the porridge</legend>
+            <input type="radio" id="porridge-1" name="porridge" value="hot" checked />
+            <label for="porridge-hot">Too hot?</label>
 
-    <legend>Was the porridge</legend>
-    <button> hot?
-    <button></button> cold?
-    <button></button> right?
+            <input type="radio" id="porridge-2" name="porridge" value="cold" />
+            <label for="porridge-cold">Too cold?</label>
+            
+            <input type="radio" id="porridge-3" name="porridge" value="right" />
+            <label for="porridge-right">Just right?</label>
+        </fieldset>
+        <fieldset>
+            <legend>Were the beds</legend>
+            <input type="radio" id="beds-1" name="beds" value="hard" checked />
+            <label for="beds-hard">Too hard?</label>
 
-    <legend>Were the beds</legend>
-    <button></button> Too hard?
-    <button></button> Too soft?
-    <button></button> Just right?
+            <input type="radio" id="beds-2" name="beds" value="soft" />
+            <label for="beds-soft">Too soft?</label>
 
-    <legend></legend>Describe the chairs</legend>
-    <button></button> Comfy
-    <button></button> Luxurious
-    <button></button> Hi-tech
-    <button></button> Pretty
-    <button></button> Majestic
+            <input type="radio" id="beds-3" name="beds" value="right" />
+            <label for="beds-right">Just right?</label>
+        </fieldset>
+
+    <legend>Describe the chairs</legend>
+    <input type="radio" id="chairs-1" name="chairs" value="comfy" />
+    <label for="chairs-comfy">Comfy</label>
+
+    <input type="radio" id="chairs-2" name="chairs" value="luxurious" />
+    <label for="chairs-luxurious">Luxurious</label>
+
+    <input type="radio" id="chairs-3" name="chairs" value="hi-tech" />
+    <label for="chairs-hitech">Hi-tech</label>
+
+    <input type="radio" id="chairs-4" name="chairs" value="pretty" />
+    <label for="chairs-pretty">Pretty</label>
+
+    <input type="radio" id="chairs-5" name="chairs" value="majestic" />
+    <label for="chairs-majestic">Majestic</label>
 
     --
 
     <h3>About your hosts</h3>
 
-    <legend></legend>Who's your favorite bear?</legend>
-    <button></button> Papa bear
-    <button></button> Mama bear
-    <button></button> Junior
-    <button></button> Dozer
+    <legend>Who's your favorite bear?</legend>
+    <input type="radio" id="bear-papa" name="favorite-bear" value="papa" />
+    <label for="bear-papa">Papa bear</label>
+    <input type="radio" id="bear-mama" name="favorite-bear" value="mama" />
+    <label for="bear-mama">Mama bear</label>
+    <input type="radio" id="bear-junior" name="favorite-bear" value="junior" />
+    <label for="bear-junior">Junior</label>
+    <input type="radio" id="bear-dozer" name="favorite-bear" value="dozer" />
+    <label for="bear-dozer">Dozer</label>
 
-    <legend></legend>Which greeting did you prefer?</legend>
-    <button></button> Wave
-    <button></button> Friendly greeting
-    <button></button> Growl
-    <button></button> Claw marks in the door
+    <legend>Which greeting did you prefer?</legend>
+    <input type="radio" id="greeting-wave" name="greeting" value="wave" />
+    <label for="greeting-wave">Wave</label>
+    <input type="radio" id="greeting-friendly" name="greeting" value="friendly" />
+    <label for="greeting-friendly">Friendly greeting</label>
+    <input type="radio" id="greeting-growl" name="greeting" value="growl" />
+    <label for="greeting-growl">Growl</label>
+    <input type="radio" id="greeting-claw" name="greeting" value="claw" />
+    <label for="greeting-claw">Claw marks in the door</label>
 
     --
 
@@ -84,5 +112,6 @@ Description: Assignment 4 part 5 feedback form-->
     <button>Submit</button>
 
     --
+    </form>
   </body>
 </html>
