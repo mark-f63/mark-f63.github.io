@@ -35,6 +35,7 @@ Description: This is an html file for assignment 5 web accessibility-->
     <main>
       <article>
         <h2>The trouble with Bears</h2>
+
         <p>By Evan Wild</p>
 
         <p>Tall, lumbering, angry, dangerous. The real live bears of this world are proud, independent creatures, self-serving and always on the hunt for food. Nothing like the bears you see on TV, like Baloo from renowned documentary, The Jungle Book.</p>
@@ -90,7 +91,6 @@ Description: This is an html file for assignment 5 web accessibility-->
         
         <p>Urban bears will sleep anywhere they can, from bus shelters and parks, to the toilets in McDonalds, to their own apartment.</p>
         
-        
         <h2>Mating rituals</h2>
        
         <p>Bears are romantic creatures by nature, and will naturally look for a mate that they can spend the rest of their lives with. They will woo a potential suitor by making their dwelling look attractive — for example with cave paintings or a bed of reeds in the case of a wild bear, and mood lighting and a Michael Bublé CD in the case of an urban bear.</p>
@@ -100,7 +100,7 @@ Description: This is an html file for assignment 5 web accessibility-->
         <audio controls>
           <source src="media/bear.mp3" type="audio/mp3">
           <source src="media/bear.ogg" type="audio/ogg">
-          <p>It looks like your browser doesn't support HTML5 audio players.</p>
+          <p>It looks like your browser doesn't support HTML5 audio players. Lets try a different audio file link <a href="media/bear.mp3">audio file for bears</a>instead.</p>
         </audio>
 
         <aside>
@@ -121,11 +121,11 @@ Description: This is an html file for assignment 5 web accessibility-->
 
             <form class="comment-form">
               <div class="flex-pair">
-                Your name:
+                <label for="name">Your name:</label>
                 <input type="text" name="name" id="name" placeholder="Enter your name">
               </div>
               <div class="flex-pair">
-                Your comment:
+                <label for="comment">Your comment:</label>
                 <input type="text" name="comment" id="comment" placeholder="Enter your comment">
               </div>
               <div>
